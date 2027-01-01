@@ -8,3 +8,44 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Build
+/target
+/node_modules
+/public/build
+/public/hot
+/bootstrap/ssr
+
+# SQLite
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/
+
+# FIT exports
+*.fit
+*.FIT
+
+# Editor and OS, from the skeleton
+*.log
+.DS_Store
+Thumbs.db
+/.cargo/config.local.toml
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+/storage/framework/sessions/
